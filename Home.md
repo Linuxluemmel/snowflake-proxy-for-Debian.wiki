@@ -12,7 +12,7 @@ Otherwise Yes !
 
 -summary-interval 15m -capacity 10 -log /var/log/snowflake.log 
 
-Where is the file stored to change this values ? 
+# Where is the file stored to change this values ? 
 
 /usr/lib/systemd/system/snowflake-proxy.service
 
